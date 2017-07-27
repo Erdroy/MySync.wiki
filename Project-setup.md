@@ -1,4 +1,4 @@
-Project setup for MySYNC versions R1 up to R3.
+Project setup for current MySYNC version (r4).
 
 * Server setup (Windows):
 https://www.youtube.com/watch?v=iSK4jnS5ZzI
